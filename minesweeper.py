@@ -102,10 +102,10 @@ def get_label(r, c):
 
 # ===== 主程式從這裡開始 =====
 
-st.title("💣 踩地雷")
+st.title("踩地雷")
 
 # 遊戲說明：放在可以展開／收合的區塊裡（expanded=True 代表一開始就展開）
-with st.expander("📖 遊戲說明", expanded=True):
+with st.expander("遊戲說明", expanded=True):
     st.write("**目標：** 打開所有沒有地雷的格子，就算獲勝。")
     st.write("**玩法：**")
     st.write("1. 選擇「挖開」模式，點一格就會把它打開。")
